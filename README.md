@@ -1,13 +1,80 @@
+<div align="center">
+
 # Mural
 
-Widgets para a área de trabalho do Windows 10 e 11: relógio, calendário, notas, música, timer, prateleira de atalhos, porta-retratos, chuva, neve e um gato que passeia por cima de tudo.
+**Relógio, notas, agenda e dois gatos morando na área de trabalho do seu Windows.**
 
-**[Baixar o Mural](https://github.com/br-robles/mural-app/raw/main/Mural-windows.zip)**
+[<img src="midia/baixar.png" alt="Baixar o Mural para Windows 10 e 11" height="56">](https://github.com/br-robles/mural-app/raw/main/Mural-windows.zip)
 
-1. Extraia a pasta para um lugar fixo, como Documentos.
-2. Abra `Mural.exe`. O Windows pode avisar que não reconhece o programa: clique em "Mais informações" e em "Executar assim mesmo".
+[<img src="midia/mural.webp" alt="Gravação do Mural: um compromisso criado por texto, os gatos comendo, correndo atrás do novelo e do laser, chuva e neve" width="900">](midia/mural.mp4)
+
+<sub>Gravado no Windows, com a versão 1.1. [Ver o vídeo em qualidade maior](midia/mural.mp4)</sub>
+
+</div>
+
+O Mural põe widgets direto na área de trabalho. Eles ficam atrás das suas janelas, não aparecem no Alt+Tab e não somem quando você aperta Win+D. É grátis e em português.
+
+## O que ele tem
+
+| Widget | Para que serve |
+|---|---|
+| **Relógio e calendário** | Escreva "dentista sexta 15h" ou "aluguel todo dia 5" e ele marca e avisa na hora. |
+| **Notas** | Coloridas, com listas de tarefas. Dá para guardar uma nota e pedir que ela volte em outro dia. |
+| **Timer e contagem regressiva** | Ciclos de foco de 25/5 e quantos dias faltam para a viagem. |
+| **Música** | Mostra o que está tocando no Spotify, no navegador e em outros programas, com os controles. |
+| **Prateleira** | Arraste arquivos, pastas e links para abrir com um clique. |
+| **Porta-retratos** | Passa as fotos de uma pasta sua. |
+| **Chuva e neve** | A chuva bate nos widgets, e a neve se acumula em cima deles. |
+
+## Os gatos
+
+<img src="midia/dia.jpg" alt="Os dois gatos tentando pegar o novelo pendurado em um widget" width="49%"> <img src="midia/neve.jpg" alt="Tema escuro, com neve acumulada sobre os widgets e os gatos sentados neles" width="49%">
+
+Um ou dois gatos passeiam por cima dos widgets. Você escolhe a cor, o nome e se usam coleira ou laço.
+
+- Deixe o mouse parado neles para fazer carinho, ou pegue pelo cangote e solte em outro lugar.
+- Encha o potinho, jogue o novelo ou brinque com o laser.
+- Eles entram na caixa, dormem na almofada, dançam com a música e fogem do trovão.
+- Quando chega a hora de um compromisso, um deles traz a plaquinha com o lembrete.
+
+Não quer gato? Dá para esconder no menu.
+
+## Instalar
+
+1. **[Baixe o Mural](https://github.com/br-robles/mural-app/raw/main/Mural-windows.zip)** e extraia a pasta para um lugar fixo, como Documentos.
+2. Abra `Mural.exe`. O Windows pode avisar que não reconhece o programa: clique em **Mais informações** e em **Executar assim mesmo**.
 3. Escolha os widgets e o gato na tela de boas-vindas.
 
-O Mural avisa quando sai versão nova e atualiza com um clique. Suas notas ficam só no seu computador.
+Quando sair versão nova, o Mural avisa e atualiza com um clique.
 
-Os arquivos `versao.txt` e `Mural-*.exe` são os que o próprio programa usa para se atualizar.
+## Atalhos
+
+| Atalho | O que faz |
+|---|---|
+| <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>N</kbd> | Anota um compromisso ou item de lista, em qualquer programa |
+| <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>G</kbd> | Segure e mexa o mouse para o laser |
+| Botão direito no calendário ou no ícone perto do relógio | Todas as opções, inclusive iniciar com o Windows |
+
+## Perguntas
+
+<details><summary><b>Deixa o computador lento?</b></summary><br>Nos testes, ele usou de 45 a 60 MB de memória. A chuva e a neve vêm desligadas e param sozinhas quando uma janela cobre a tela.</details>
+
+<details><summary><b>Meus dados vão para algum lugar?</b></summary><br>Não. Notas e compromissos ficam só no seu computador, em <code>%APPDATA%\Mural</code>. A internet é usada apenas para buscar versão nova aqui no GitHub.</details>
+
+<details><summary><b>Como eu removo?</b></summary><br>Desligue "Iniciar com o Windows" no menu, escolha Sair e apague a pasta do programa. Para apagar também as notas, apague <code>%APPDATA%\Mural</code>.</details>
+
+## Me paga um cafezinho?
+
+O Mural é grátis. Se ele alegrou a sua área de trabalho, um Pix de qualquer valor ajuda, e a ração dos gatos agradece.
+
+<div align="center">
+
+<img src="midia/cafezinho.png" alt="QR Code do Pix para apoiar o Mural" width="300">
+
+</div>
+
+No celular, copie o código e cole em **Pix copia e cola**, no app do seu banco:
+
+```
+00020126580014br.gov.bcb.pix013699c29331-132f-437a-a38d-4e2c5f2834ca5204000053039865802BR5906ROBLES6006BRASIL62070503***6304315E
+```
