@@ -4,7 +4,7 @@
 
 **Relógio, notas, agenda e dois gatos morando na área de trabalho do seu Windows.**
 
-[<img src="midia/baixar.png" alt="Baixar o Mural para Windows 10 e 11" height="56">](https://github.com/br-robles/mural-app/raw/main/Mural-windows.zip)
+[<img src="midia/baixar.png" alt="Baixar o Mural para Windows 10 e 11" height="56">](https://github.com/br-robles/mural-app/raw/main/Mural.exe)
 
 [<img src="midia/mural.webp" alt="Gravação do Mural: um compromisso criado por texto, os gatos comendo, correndo atrás do novelo e do laser, chuva e neve" width="900">](midia/mural.mp4)
 
@@ -41,8 +41,8 @@ Não quer gato? Dá para esconder no menu.
 
 ## Instalar
 
-1. **[Baixe o Mural](https://github.com/br-robles/mural-app/raw/main/Mural-windows.zip)** e extraia a pasta para um lugar fixo, como Documentos.
-2. Abra `Mural.exe`. O Windows pode avisar que não reconhece o programa: clique em **Mais informações** e em **Executar assim mesmo**.
+1. **[Baixe o Mural](https://github.com/br-robles/mural-app/raw/main/Mural.exe)** e guarde o `Mural.exe` em um lugar fixo, como uma pasta Mural em Documentos. É só esse arquivo, sem instalador.
+2. Abra o `Mural.exe`. O Windows pode avisar que não reconhece o programa, porque ele não tem assinatura digital: clique em **Mais informações** e em **Executar assim mesmo**.
 3. Escolha os widgets e o gato na tela de boas-vindas.
 
 Quando sair versão nova, o Mural avisa e atualiza com um clique.
@@ -61,7 +61,7 @@ Quando sair versão nova, o Mural avisa e atualiza com um clique.
 
 <details><summary><b>Meus dados vão para algum lugar?</b></summary><br>Não. Notas e compromissos ficam só no seu computador, em <code>%APPDATA%\Mural</code>. A internet é usada apenas para buscar versão nova aqui no GitHub.</details>
 
-<details><summary><b>Como eu removo?</b></summary><br>Desligue "Iniciar com o Windows" no menu, escolha Sair e apague a pasta do programa. Para apagar também as notas, apague <code>%APPDATA%\Mural</code>.</details>
+<details><summary><b>Como eu removo?</b></summary><br>Desligue "Iniciar com o Windows" no menu, escolha Sair e apague o <code>Mural.exe</code>. Para apagar também as notas, apague <code>%APPDATA%\Mural</code>.</details>
 
 ## Me paga um cafezinho?
 
