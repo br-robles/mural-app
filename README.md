@@ -41,7 +41,7 @@ Não quer gato? Dá para esconder no menu.
 
 ## Instalar
 
-1. **[Baixe o Mural](https://github.com/br-robles/mural-app/raw/main/Mural.exe)** e guarde o `Mural.exe` em um lugar fixo, como uma pasta Mural em Documentos. É só esse arquivo, sem instalador.
+1. **[Baixe o Mural](https://github.com/br-robles/mural-app/raw/main/Mural.exe)** e guarde o `Mural.exe` em um lugar fixo, como uma pasta Mural em Documentos. É só esse arquivo, sem instalador. O Edge pode segurar o download por ser um arquivo pouco baixado: abra as opções dele na lista de downloads e escolha manter.
 2. Abra o `Mural.exe`. O Windows pode avisar que não reconhece o programa, porque ele não tem assinatura digital: clique em **Mais informações** e em **Executar assim mesmo**.
 3. Escolha os widgets e o gato na tela de boas-vindas.
 
