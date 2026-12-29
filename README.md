@@ -14,15 +14,21 @@
 
 O Mural põe widgets direto na área de trabalho. Eles ficam atrás das suas janelas, não aparecem no Alt+Tab e não somem quando você aperta Win+D. É grátis e em português.
 
+## Novo na versão 1.2
+
+Ambientes separados para casa e trabalho, central de notas, vários timers e prateleiras, setas para trocar de programa na música e, em testes por convite, notas no Google Tarefas. Veja [todas as novidades](NOVIDADES.md).
+
 ## O que ele tem
 
 | Widget | Para que serve |
 |---|---|
 | **Relógio e calendário** | Escreva "dentista sexta 15h" ou "aluguel todo dia 5" e ele marca e avisa na hora. |
 | **Notas** | Coloridas, com listas de tarefas. Dá para guardar uma nota e pedir que ela volte em outro dia. |
-| **Timer e contagem regressiva** | Ciclos de foco de 25/5 e quantos dias faltam para a viagem. |
-| **Música** | Mostra o que está tocando no Spotify, no navegador e em outros programas, com os controles. |
-| **Prateleira** | Arraste arquivos, pastas e links para abrir com um clique. |
+| **Central de notas** | Procure em todas as notas e escolha o que fica na tela. |
+| **Ambientes** | Casa e Trabalho no mesmo computador, cada um com as próprias notas, widgets e aparência. |
+| **Timer e contagem regressiva** | Vários timers com nome, ciclos de foco de 25/5 e quantos dias faltam para a viagem. |
+| **Música** | Mostra o que está tocando no Spotify, no navegador e em outros programas, com os controles e setas para passar de um para outro. |
+| **Prateleiras** | Arraste arquivos, pastas e links para abrir com um clique. Dá para ter até 8, cada uma com um nome. |
 | **Porta-retratos** | Passa as fotos de uma pasta sua. |
 | **Chuva e neve** | A chuva bate nos widgets, e a neve se acumula em cima deles. |
 
@@ -45,7 +51,7 @@ Não quer gato? Dá para esconder no menu.
 2. Abra o `Mural.exe`. O Windows pode avisar que não reconhece o programa, porque ele não tem assinatura digital: clique em **Mais informações** e em **Executar assim mesmo**.
 3. Escolha os widgets e o gato na tela de boas-vindas.
 
-Quando sair versão nova, o Mural avisa e atualiza com um clique.
+Quando sair versão nova, o Mural avisa e atualiza com um clique. O que mudou em cada uma está em [Releases](https://github.com/br-robles/mural-app/releases) e no menu do Mural, em Atualizações.
 
 ## Atalhos
 
@@ -53,13 +59,14 @@ Quando sair versão nova, o Mural avisa e atualiza com um clique.
 |---|---|
 | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>N</kbd> | Anota um compromisso ou item de lista, em qualquer programa |
 | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>G</kbd> | Segure e mexa o mouse para o laser |
+| <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>A</kbd> | Passa para o próximo ambiente |
 | Botão direito no calendário ou no ícone perto do relógio | Todas as opções, inclusive iniciar com o Windows |
 
 ## Perguntas
 
 <details><summary><b>Deixa o computador lento?</b></summary><br>Nos testes, ele usou de 45 a 60 MB de memória. A chuva e a neve vêm desligadas e param sozinhas quando uma janela cobre a tela.</details>
 
-<details><summary><b>Meus dados vão para algum lugar?</b></summary><br>Não. Notas e compromissos ficam só no seu computador, em <code>%APPDATA%\Mural</code>. A internet é usada apenas para buscar versão nova aqui no GitHub.</details>
+<details><summary><b>Meus dados vão para algum lugar?</b></summary><br>Só se você quiser. Notas e compromissos ficam no seu computador, em <code>%APPDATA%\Mural</code>, e a internet é usada para buscar versão nova aqui no GitHub. Se você ligar o Google Tarefas ou a cópia no Google Drive, que vêm desligados, o conteúdo daquele ambiente vai para a sua própria conta do Google, e para nenhum outro lugar.</details>
 
 <details><summary><b>Como eu removo?</b></summary><br>Desligue "Iniciar com o Windows" no menu, escolha Sair e apague o <code>Mural.exe</code>. Para apagar também as notas, apague <code>%APPDATA%\Mural</code>.</details>
 
